@@ -1,0 +1,112 @@
+{
+  "js": [
+    {
+      "text": "Proficiency with the <strong>this</strong> context binding in different execution contexts—<strong>arrow functions</strong>, explicit binding via <strong>call</strong>, <strong>apply</strong>, and <strong>bind</strong>, and the implications for method references in event handlers",
+      "level": "Advanced"
+    },
+    {
+      "text": "Expert-level understanding of <strong>Promises</strong>, <strong>async/await</strong> syntax, and their relationship to the JavaScript concurrency model",
+      "level": "Advanced"
+    },
+    {
+      "text": "Ability to identify and prevent <strong>memory leaks</strong> related to <strong>promise retention</strong>, understanding how resolved promises can hold references to large objects that prevent garbage collection in certain Node.js scenarios.",
+      "level": "Advanced"
+    },
+    {
+      "text": "Recognition of the performance tradeoffs between <strong>async/await</strong> and <strong>Promise chains</strong> when handling HTTP requests or I/O operations, and optimization strategies for each approach",
+      "level": "Advanced"
+    },
+    {
+      "text": "Implementation of proper error propagation through <strong>promise chains</strong> and <strong>async contexts</strong> using <strong>try-catch blocks</strong> and <strong>error boundaries</strong>.",
+      "level": "Intermediate"
+    },
+    {
+      "text": "Advanced <strong>DOM</strong> querying techniques using <strong>querySelector</strong>, <strong>querySelectorAll</strong>, and performance implications of different selection strategies.",
+      "level": "Intermediate"
+    },
+    {
+      "text": "<strong>Event delegation</strong> patterns for efficient handling of dynamic <strong>element creation and removal</strong>, reducing <strong>memory overhead</strong> and improving <strong>application scalability</strong>.",
+      "level": "Intermediate"
+    },
+    {
+      "text": "Understanding of <strong>event bubbling</strong>, <strong>event capturing</strong>, and proper use of <strong>stopPropagation</strong> and <strong>preventDefault</strong> without inadvertently blocking critical browser functionality.",
+      "level": "Intermediate"
+    },
+    {
+      "text": "Manipulation of document structure with <strong>performance considerations for batch operations</strong> using document fragments.",
+      "level": "Intermediate"
+    },
+    {
+      "text": "Mastery of array transformation methods—<strong>map</strong>, <strong>reduce</strong>, and <strong>filter</strong>—and composition patterns for building complex data pipelines from reusable functions.",
+      "level": "Beginner"
+    }
+  ],
+  "angular": [
+    {
+      "text": "<p>Expertise&nbsp;in&nbsp;<strong>Angular&nbsp;(Latest)</strong>&nbsp;with&nbsp;<strong>standalone&nbsp;components&nbsp;and&nbsp;signals</strong></p>",
+      "level": "Intermediate"
+    },
+    {
+      "text": "Advanced knowledge of <strong>RxJS</strong> and reactive programming patterns",
+      "level": "Advanced"
+    },
+    {
+      "text": "Experience with <strong>Angular routing</strong>, lazy loading, and state management",
+      "level": "Intermediate"
+    },
+    {
+      "text": "Proficient in <strong>Angular testing</strong> with Jasmine and Karma",
+      "level": "Intermediate"
+    },
+    {
+      "text": "Strong understanding of <strong>dependency injection</strong> and modular architecture",
+      "level": "Intermediate"
+    }
+  ],
+  "react": [
+    {
+      "text": "<p><span style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">Able&nbsp;to</span><strong style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">&nbsp;build&nbsp;static&nbsp;and&nbsp;interactive&nbsp;UI&nbsp;components</strong><span style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">&nbsp;using&nbsp;basic&nbsp;React&nbsp;fundamentals</span></p><ul><li><span style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">React&nbsp;basics&nbsp;and&nbsp;how&nbsp;React&nbsp;works</span></li><li><span style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">JSX/TSX&nbsp;syntax&nbsp;and&nbsp;how&nbsp;to&nbsp;write&nbsp;them&nbsp;properly</span></li><li><span style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">Creating&nbsp;functional&nbsp;components</span></li><li><span style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">Rendering&nbsp;elements&nbsp;to&nbsp;the&nbsp;DOM</span></li><li><span style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">Event&nbsp;handling&nbsp;basics&nbsp;(onClick,&nbsp;onChange)</span></li><li><span style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">Component&nbsp;structure&nbsp;and&nbsp;best&nbsp;practices</span></li><li><span style=\"color: oklch(0.9296 0.007 106.53); background-color: oklch(0.2167 0.002 197.04);\">Understanding&nbsp;the&nbsp;component&nbsp;lifecycle&nbsp;concept</span></li></ul>",
+      "level": "Beginner"
+    }
+  ],
+  "nextjs": [
+    {
+      "text": "Expertise in <strong>Next.js</strong> server-side rendering and static generation",
+      "level": "Advanced"
+    },
+    {
+      "text": "Experience with <strong>API routes</strong> and serverless functions",
+      "level": "Advanced"
+    },
+    {
+      "text": "Knowledge of <strong>Next.js routing</strong> and dynamic routes",
+      "level": "Intermediate"
+    },
+    {
+      "text": "Proficient in <strong>image optimization</strong> and performance tuning",
+      "level": "Intermediate"
+    },
+    {
+      "text": "Understanding of <strong>deployment</strong> strategies on Vercel and other platforms",
+      "level": "Beginner"
+    }
+  ],
+  "genai": [
+    {
+      "text": "Understanding how <strong>generative AI transforms organizations</strong> across different business functions and industries",
+      "level": "Beginner"
+    },
+    {
+      "text": "Knowledge of how generative AI uses <strong>foundation models</strong> and <strong>prompt engineering</strong> to create business value",
+      "level": "Beginner"
+    },
+    {
+      "text": "Familiarity with <strong>Google Cloud's unique strengths</strong> in the field of generative AI",
+      "level": "Beginner"
+    },
+    {
+      "text": "Understanding of <strong>Google Cloud-recommended steps</strong> to successfully implement transformational generative AI solutions",
+      "level": "Beginner"
+    }
+  ]
+}
